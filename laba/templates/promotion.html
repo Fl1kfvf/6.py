@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %}Промо-кампания{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <h1 class="promotion-title mb-4">Промо-кампания Миссии Марс</h1>
+        {% for phrase in phrases %}
+            <p class="fs-5">{{ phrase }}</p>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

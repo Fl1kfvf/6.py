@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %}Загрузка фото{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <h1 class="mission-title mb-4">Загрузка фотографии для участника {{ nickname }}</h1>
+        
+        <form method="POST" enctype="multipart/form-data">
+            <div class="mb-3">
+                <label for="photo" class="form-label">Выберите фотографию</label>
+                <input type="file" class="form-control" id="photo" name="photo" accept="image/*" required>
+            </div>
+            <button type="submit" class="btn btn-primary">Загрузить</button>
+        </form>
+        
+        {% if filename %}
+        <div class="mt-4">
+            <h3 class="subtitle">Ваша текущая фотография:</h3>
+            <img src="{{ url_for('static', filename='images/' + filename) }}" 
+                 alt="Фото участника {{ nickname }}" class="img-fluid rounded shadow mt-2" 
+                 style="max-height: 400px;">
+        </div>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}

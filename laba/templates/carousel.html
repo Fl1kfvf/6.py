@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+
+{% block title %}Галерея Марса{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-10">
+        <h1 class="mission-title text-center mb-4">Марсианские ландшафты</h1>
+        
+        <div id="marsCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#marsCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#marsCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#marsCarousel" data-bs-slide-to="2"></button>
+            </div>
+            
+            <div class="carousel-inner rounded">
+                <div class="carousel-item active">
+                    <img src="{{ url_for('static', filename='images/mars1.jpg') }}" 
+                         class="d-block w-100" alt="Марсианский пейзаж 1" style="height: 500px; object-fit: cover;">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Красные равнины Марса</h5>
+                        <p>Обширные равнины, покрытые красной пылью</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="{{ url_for('static', filename='images/mars2.jpg') }}" 
+                         class="d-block w-100" alt="Марсианский пейзаж 2" style="height: 500px; object-fit: cover;">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Марсианские каньоны</h5>
+                        <p>Глубокие каньоны и долины на поверхности Марса</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="{{ url_for('static', filename='images/mars3.jpg') }}" 
+                         class="d-block w-100" alt="Марсианский пейзаж 3" style="height: 500px; object-fit: cover;">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Полярные шапки Марса</h5>
+                        <p>Ледяные шапки на полюсах Красной планеты</p>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="carousel-control-prev" type="button" data-bs-target="#marsCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#marsCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        
+        <div class="mt-4">
+            <h2 class="subtitle">Исследуйте Марс с нами!</h2>
+            <p class="lead">Эти удивительные пейзажи скоро станут реальностью для первых колонистов Марса. 
+            Присоединяйтесь к нашей миссии и станьте частью истории!</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

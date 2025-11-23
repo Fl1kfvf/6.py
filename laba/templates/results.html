@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block title %}Результаты отбора{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8 text-center">
+        <h1 class="mission-title">Результаты отбора</h1>
+        <div class="card mt-4">
+            <div class="card-body">
+                <h3 class="card-title subtitle">Поздравляем, {{ nickname }}!</h3>
+                <p class="card-text fs-5">Вы успешно прошли <strong>{{ level }}-й этап</strong> отбора.</p>
+                <p class="card-text fs-5">Ваш текущий рейтинг: <strong>{{ rating }}</strong></p>
+                <div class="alert alert-success mt-3">
+                    <h4 class="alert-heading">Отличный результат!</h4>
+                    <p>Следующий этап отбора начнется скоро.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

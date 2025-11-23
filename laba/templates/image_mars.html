@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block title %}Привет, Марс!{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8 text-center">
+        <h1 class="mission-title">Привет, Марс!</h1>
+        <h2 class="subtitle">Жди нас, Марс!</h2>
+        <div class="mt-4">
+            <img src="{{ url_for('static', filename='images/mars.jpg') }}" 
+                 alt="Марс" class="img-fluid rounded shadow">
+            <p class="mt-2 text-muted">Вот он, Марс! Красная планета, которая станет нашим новым домом.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
